@@ -238,18 +238,26 @@ Operating system identification was inconclusive. No specific operating system i
 
 ### Full TCP Port Scan
 
-![Full TCP Scan](screenshots/full_tcp_scan.png)
+## Scan Evidence and Screenshots
 
-### Service and Version Detection
+The following screenshots provide visual evidence of the Nmap scans performed during this lab.
 
+### 1. Host Discovery
+![Host Discovery](screenshots/host_discovery.png)
+
+### 2. Selected TCP Port Scan
+![Selected TCP Port Scan](screenshots/selected_ports_scan.png)
+
+### 3. Full TCP Port Scan
+![Full TCP Port Scan](screenshots/full_tcp_scan.png)
+
+### 4. Service and Version Detection
 ![Service Detection](screenshots/service_detection.png)
 
-### Default Script Scan
-
+### 5. Default Script Scan
 ![Default Script Scan](screenshots/default_script_scan.png)
 
-### Operating System Detection
-
+### 6. Operating System Detection
 ![OS Detection](screenshots/os_detection.png)
 
 ## Project Structure
