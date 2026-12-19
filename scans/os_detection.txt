@@ -1,0 +1,15 @@
+# Nmap 7.99 scan initiated Sat Dec 19 16:58:34 2026 as: /usr/lib/nmap/nmap -O -oN os_detection.txt 172.20.61.64
+Nmap scan report for 172.20.61.64
+Host is up (0.0036s latency).
+Not shown: 999 filtered tcp ports (no-response)
+PORT     STATE SERVICE
+8000/tcp open  http-alt
+Warning: OSScan results may be unreliable because we could not find at least 1 open and 1 closed port
+Device type: VoIP adapter|bridge|general purpose
+Running (JUST GUESSING): AT&T embedded (93%), Oracle Virtualbox (92%), Slirp (92%), QEMU (90%)
+OS CPE: cpe:/o:oracle:virtualbox cpe:/a:danny_gasparovski:slirp cpe:/a:qemu:qemu
+Aggressive OS guesses: AT&T BGW210 voice gateway (93%), Oracle Virtualbox Slirp NAT bridge (92%), QEMU user mode network gateway (90%)
+No exact OS matches for host (test conditions non-ideal).
+
+OS detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Sat Dec 19 16:58:46 2026 -- 1 IP address (1 host up) scanned in 11.54 seconds

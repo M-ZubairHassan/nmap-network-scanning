@@ -1,1 +1,4 @@
-
+# Nmap 7.99 scan initiated Sat Dec 19 16:56:43 2026 as: /usr/lib/nmap/nmap -sn -oN host_discovery.txt 172.20.61.64
+Nmap scan report for 172.20.61.64
+Host is up (0.00075s latency).
+# Nmap done at Sat Dec 19 16:56:44 2026 -- 1 IP address (1 host up) scanned in 0.55 seconds

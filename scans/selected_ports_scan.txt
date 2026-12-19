@@ -1,0 +1,14 @@
+# Nmap 7.99 scan initiated Sat Dec 19 16:57:22 2026 as: /usr/lib/nmap/nmap -sS -p 22,53,80,443,3306,8000,8080 -oN selected_ports_scan.txt 172.20.61.64
+Nmap scan report for 172.20.61.64
+Host is up (0.0012s latency).
+
+PORT     STATE    SERVICE
+22/tcp   filtered ssh
+53/tcp   filtered domain
+80/tcp   filtered http
+443/tcp  filtered https
+3306/tcp filtered mysql
+8000/tcp open     http-alt
+8080/tcp filtered http-proxy
+
+# Nmap done at Sat Dec 19 16:57:24 2026 -- 1 IP address (1 host up) scanned in 2.10 seconds

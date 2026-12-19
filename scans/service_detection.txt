@@ -1,0 +1,9 @@
+# Nmap 7.99 scan initiated Sat Dec 19 16:46:52 2026 as: /usr/lib/nmap/nmap -sV -p 8000 -oN service_detection.txt 172.20.61.64
+Nmap scan report for 172.20.61.64
+Host is up (0.0019s latency).
+
+PORT     STATE SERVICE VERSION
+8000/tcp open  http    SimpleHTTPServer 0.6 (Python 3.13.12)
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Sat Dec 19 16:46:59 2026 -- 1 IP address (1 host up) scanned in 6.87 seconds
