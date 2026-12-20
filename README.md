@@ -255,7 +255,7 @@ The following screenshots provide visual evidence of the Nmap scans performed du
 ![Default Script Scan](screenshots/default_script_scan.png)
 
 ### 6. Operating System Detection
-![OS Detection](screenshots/os_detection.png)
+![OS Detection](screenshots/os_detection.png.
 
 ## Project Structure
 
