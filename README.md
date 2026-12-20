@@ -270,10 +270,12 @@ nmap-network-scanning/
 │   ├── default_script_scan.txt
 │   └── os_detection.txt
 └── screenshots/
-    ├── full_tcp_scan.png
-    ├── service_detection.png
-    ├── default_script_scan.png
-    └── os_detection.png
+        ├── default_script_scan.png
+        ├── full_tcp_scan.png
+        ├── host_discovery.png
+        ├── os_detection.png
+        ├── selected_ports_scan.png
+        └── service_detection.png
 ```
 
 ## Tools and Technologies
