@@ -234,9 +234,6 @@ Operating system identification was inconclusive. No specific operating system i
 
 **Note:** These are general security observations. This lab did not establish that the target was vulnerable or compromised.
 
-## Scan Evidence and Screenshots
-
-### Full TCP Port Scan
 
 ## Scan Evidence and Screenshots
 
